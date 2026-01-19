@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Wallet - Menú Principal</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+ <style>
+    body { background-color: #f8f9fa; padding-top: 50px; }
+    .menu-container { max-width: 500px; margin: auto; background: white; padding: 30px; border-radius: 10px; text-align: center; }
+    .balance-box { background: #e9ecef; padding: 20px; border-radius: 8px; margin-bottom: 25px; }
+    .btn-action { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container menu-container">
+    <h2 class="mb-4">Menú Principal</h2>
+    <div class="balance-box">
+      <p class="text-muted mb-0">Saldo actual</p>
+      <h3 class="display-4 text-success">$60,000</h3>
+    </div>
+    <div class="d-flex flex-column">
+      <a href="deposit.html" class="btn btn-primary btn-lg btn-action">Depositar</a>
+      <a href="sendmoney.html" class="btn btn-primary btn-lg btn-action">Enviar Dinero</a>
+      <a href="transactions.html" class="btn btn-info btn-lg btn-action">Últimos Movimientos</a>
+      <hr>
+      <a href="login.html" class="btn btn-outline-danger btn-sm">Cerrar Sesión</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Películas de Marvel</title>
+     <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Películas de Marvel</h1>
+
+        <img src="https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2018/04/avengers_infinity_war_joe_anthony_russo.jpg?fit=1500%2C1000&quality=50&strip=all&ssl=1" 
+             alt="Avengers Infinity War" 
+             class="poster">
+
+        <nav class="fase-nav">
+            <ul>
+                <li><a href="#fase1">Fase 1</a></li>
+                <li><a href="#fase2">Fase 2</a></li>
+                <li><a href="#fase3">Fase 3</a></li>
+            </ul>
+        </nav>
+
+        <section id="fase1">
+            <h2>Fase 1</h2>
+            <div class="movie-card">
+                <h3>Iron Man (2008)</h3>
+                <p>Dirigida por <strong>Jon Favreau</strong>, protagonizada por Robert Downey Jr.</p>
+            </div>
+            <div class="movie-card">
+                <h3>The Incredible Hulk (2008)</h3>
+                <p>Dirigida por <strong>Louis Leterrier</strong>, protagonizada por Edward Norton.</p>
+            </div>
+        </section>
+
+        <section id="fase2">
+            <h2>Fase 2</h2>
+            <div class="movie-card">
+                <h3>Thor: The Dark World (2013)</h3>
+                <p>Dirigida por Alan Taylor, protagonizada por Chris Hemsworth.</p>
+            </div>
+        </section>
+
+        <section class="video-section">
+            <h3>Tráiler Oficial</h3>
+            <iframe 
+                src="https://www.youtube.com/embed/6ZfuNTqbHE8?si=aCI8T1TgMQcKGQ3R" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <h2>Personajes Principales</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Edad Estimada</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Iron Man</td><td>50</td></tr>
+                <tr><td>Capitán América</td><td>100+</td></tr>
+                <tr><td>Thor</td><td>1500</td></tr>
+            </tbody>
+        </table>
+
+        <section class="subscription">
+            <h2>Suscríbete</h2>
+            <form>
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre...">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com">
+                </div>
+                <button type="submit">Enviar Registro</button>
+            </form>
+        </section>
+    </div>
+
+</body>
+</html>

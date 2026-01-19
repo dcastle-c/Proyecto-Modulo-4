@@ -1,0 +1,27 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallet - Menú</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+    <div class="container mt-5 text-center" style="max-width: 500px;">
+        <div class="card p-4 shadow">
+            <h2>Mi Billetera</h2>
+            <div class="alert alert-info mt-3">
+                Saldo Disponible: <strong id="balanceAmount">$0</strong>
+            </div>
+            <div class="d-grid gap-2">
+                <button class="btn btn-outline-primary btn-block btn-menu" data-target="deposit.html">Depositar</button>
+                <button class="btn btn-outline-primary btn-block btn-menu" data-target="sendmoney.html">Enviar Dinero</button>
+                <button class="btn btn-outline-primary btn-block btn-menu" data-target="transactions.html">Últimos Movimientos</button>
+            </div>
+            <hr>
+            <a href="index.html" class="btn btn-link text-danger">Cerrar Sesión</a>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

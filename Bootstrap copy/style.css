@@ -1,0 +1,98 @@
+/* Importar una fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* Contenedores principales */
+.container, .login-container, .menu-container {
+    background: #ffffff;
+    border: none;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05) !important;
+    padding: 40px !important;
+    margin-top: 50px;
+}
+
+/* Encabezados */
+h2 {
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+}
+
+/* Caja de Saldo en el Menú */
+.balance-box {
+    background: color(srgb rgb(156, 233, 239) rgb(26, 179, 171) rgb(52, 180, 222));
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    color: rgb(78, 150, 250);
+}
+
+.balance-box h3 {
+    font-weight: 700;
+    margin-top: 5px;
+    color: #000000ef !important;
+}
+
+.balance-box .text-muted {
+    color: rgba(0, 0, 0, 0.914) !important;
+}
+
+/* Botones Personalizados */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+/* Inputs de formulario */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 12px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+/* Tablas de Movimientos */
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.thead-light th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+/* Detalles de contacto en Enviar Dinero */
+.contact-details {
+    font-size: 0.8rem;
+    color: #6c757d;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Wallet - Enviar Dinero</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+<style>
+    body { background-color: #f8f9fa; padding-top: 30px; }
+    .container { max-width: 500px; background: white; padding: 25px; border-radius: 10px; }
+    .contact-details { font-size: 0.85rem; color: #666; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container shadow">
+    <h2 class="mb-4">Enviar Dinero</h2>
+    
+    <form class="mb-4">
+      <div class="input-group">
+        <input type="text" class="form-control" placeholder="Buscar contacto...">
+        <div class="input-group-append">
+          <button class="btn btn-outline-primary" type="button">Buscar</button>
+        </div>
+      </div>
+    </form>
+
+    <button class="btn btn-outline-success btn-block mb-4" data-toggle="modal" data-target="#modalContacto">
+      + Agregar nuevo contacto
+    </button>
+
+    <h5>Contactos recientes</h5>
+    <ul class="list-group mb-4">
+      <li class="list-group-item list-group-item-action">
+        <strong>John Doe</strong>
+        <span class="contact-details">CBU: 123456789 | Banco: ABC</span>
+        <button class="btn btn-sm btn-primary mt-2">Enviar</button>
+      </li>
+      <li class="list-group-item list-group-item-action">
+        <strong>Jane Smith</strong>
+        <span class="contact-details">Alias: jane.smith | Banco: XYZ</span>
+        <button class="btn btn-sm btn-primary mt-2">Enviar</button>
+      </li>
+    </ul>
+
+    <a href="menu.html" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* Cambiar el color de fondo de toda la página */
+body {
+    background-color: #59a9f0;
+}
+
+/* Personalizar el título del portfolio */
+h1 {
+    color: #2c3e50;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+}
+
+/* Cambiar el borde de las cards */
+.card {
+    border: 2px solid #173c62;
+    border-radius: 15px; /* Bordes más redondeados */
+}

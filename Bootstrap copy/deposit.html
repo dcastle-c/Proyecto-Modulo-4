@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Wallet - Depositar</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background-color: #f8f9fa; padding-top: 50px; }
+    .card { max-width: 400px; margin: auto; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title text-center">Depositar</h2>
+        <form>
+          <div class="form-group">
+            <label for="depositAmount">Monto a depositar:</label>
+            <div class="input-group">
+              <div class="input-group-prepend"><span class="input-group-text">$</span></div>
+              <input type="number" class="form-control" id="depositAmount" placeholder="0.00" min="1" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-success btn-block">Realizar depósito</button>
+        </form>
+        <div class="text-center mt-3">
+          <a href="menu.html" class="text-secondary">Volver al Menú Principal</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

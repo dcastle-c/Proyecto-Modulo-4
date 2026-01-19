@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Wallet - Enviar Dinero</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { background-color: #f8f9fa; padding-top: 30px; }
+    .container { max-width: 500px; background: white; padding: 25px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container shadow">
+    <h2 class="mb-4">Enviar Dinero</h2>
+    
+    <form class="mb-4">
+      <div class="input-group">
+        <input type="text" class="form-control" placeholder="Buscar contacto...">
+        <div class="input-group-append">
+          <button class="btn btn-outline-primary" type="button">Buscar</button>
+        </div>
+      </div>
+    </form>
+
+    <button class="btn btn-outline-success btn-block mb-4" data-toggle="modal" data-target="#modalContacto">
+      + Agregar nuevo contacto
+    </button>
+
+    <h5>Contactos recientes</h5>
+    <ul class="list-group mb-4">
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        John Doe <a href="#" class="btn btn-sm btn-primary">Enviar</a>
+      </li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        Jane Smith <a href="#" class="btn btn-sm btn-primary">Enviar</a>
+      </li>
+    </ul>
+
+    <a href="menu.html" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
+  </div>
+
+  <div class="modal fade" id="modalContacto" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Nuevo Contacto</h5>
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <input type="text" class="form-control mb-2" placeholder="Nombre completo" required>
+            <input type="text" class="form-control mb-2" placeholder="Alias o CBU" required>
+            <button type="submit" class="btn btn-success btn-block">Guardar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>

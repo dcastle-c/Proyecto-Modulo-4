@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Enviar Dinero</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+    <div class="container mt-4" style="max-width: 500px;">
+        <div class="card p-4 shadow">
+            <h3>Enviar Dinero</h3>
+            <input type="text" id="searchContact" class="form-control mb-3" placeholder="Buscar contacto por nombre...">
+            
+            <ul id="contactList" class="list-group mb-3">
+                <li class="list-group-item contact-item" style="cursor:pointer"><strong>Constanza Vergara</strong><br><small>CBU: 123456</small></li>
+                <li class="list-group-item contact-item" style="cursor:pointer"><strong>Juan Pérez</strong><br><small>CBU: 987654</small></li>
+            </ul>
+
+            <button id="showAddContact" class="btn btn-info btn-sm mb-3">Agregar nuevo contacto</button>
+            
+            <div id="newContactForm" class="border p-2 mb-3" style="display:none;">
+                <h6>Nuevo Contacto</h6>
+                <input type="text" id="newContactName" class="form-control mb-1" placeholder="Nombre">
+                <input type="number" id="newContactCBU" class="form-control mb-1" placeholder="CBU (10 dígitos)">
+                <button id="saveContact" class="btn btn-primary btn-sm">Guardar</button>
+                <button id="cancelContact" class="btn btn-secondary btn-sm">Cancelar</button>
+            </div>
+
+            <form id="sendForm">
+                <input type="text" id="selectedContact" class="form-control mb-2" readonly placeholder="Seleccione un contacto">
+                <input type="number" id="sendAmount" class="form-control mb-2" placeholder="Monto">
+                <button type="submit" id="btnEnviarDinero" class="btn btn-primary btn-block" style="display:none;">Enviar Dinero</button>
+            </form>
+            <div id="confirmMsg" class="mt-3"></div>
+            <a href="menu.html" class="btn btn-link">Volver</a>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
